@@ -3,7 +3,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import PolynomialFeatures
 from sklearn.metrics import r2_score
-
+url="https://raw.githubusercontent.com/AryanBanerjee666/ML-LAB/main/EXPERIMENT-4/house_prices_dataset.csv"
 df = pd.read_csv("house_prices_dataset.csv")
 
 X = df[["square_feet", "num_rooms", "age", "distance_to_city(km)"]]
